@@ -1,0 +1,152 @@
+[
+  {
+    "category": "商品API",
+    "module": "item",
+    "file": "skill_item.md",
+    "api_count": 57
+  },
+  {
+    "category": "订单API",
+    "module": "order",
+    "file": "skill_order.md",
+    "api_count": 21
+  },
+  {
+    "category": "用户API",
+    "module": "user",
+    "file": "skill_user.md",
+    "api_count": 3
+  },
+  {
+    "category": "店铺API",
+    "module": "score",
+    "file": "skill_score.md",
+    "api_count": 6
+  },
+  {
+    "category": "售后退款API",
+    "module": "refund",
+    "file": "skill_refund.md",
+    "api_count": 11
+  },
+  {
+    "category": "快分销API",
+    "module": "distribution",
+    "file": "skill_distribution.md",
+    "api_count": 91
+  },
+  {
+    "category": "物流API",
+    "module": "address",
+    "file": "skill_address.md",
+    "api_count": 14
+  },
+  {
+    "category": "营销API",
+    "module": "promotion",
+    "file": "skill_promotion.md",
+    "api_count": 14
+  },
+  {
+    "category": "客服API",
+    "module": "cs",
+    "file": "skill_cs.md",
+    "api_count": 4
+  },
+  {
+    "category": "虚拟API",
+    "module": "virtual",
+    "file": "skill_virtual.md",
+    "api_count": 4
+  },
+  {
+    "category": "评价API",
+    "module": "comment",
+    "file": "skill_comment.md",
+    "api_count": 3
+  },
+  {
+    "category": "服务市场API",
+    "module": "service",
+    "file": "skill_service.md",
+    "api_count": 3
+  },
+  {
+    "category": "安全API",
+    "module": "security",
+    "file": "skill_security.md",
+    "api_count": 6
+  },
+  {
+    "category": "行业API",
+    "module": "industry",
+    "file": "skill_industry.md",
+    "api_count": 4
+  },
+  {
+    "category": "快递API",
+    "module": "express",
+    "file": "skill_express.md",
+    "api_count": 9
+  },
+  {
+    "category": "账单API",
+    "module": "funds",
+    "file": "skill_funds.md",
+    "api_count": 20
+  },
+  {
+    "category": "供应链API",
+    "module": "scm",
+    "file": "skill_scm.md",
+    "api_count": 16
+  },
+  {
+    "category": "短信API",
+    "module": "public",
+    "file": "skill_public.md",
+    "api_count": 12
+  },
+  {
+    "category": "短视频API",
+    "module": "photo",
+    "file": "skill_photo.md",
+    "api_count": 6
+  },
+  {
+    "category": "电商直播API",
+    "module": "live",
+    "file": "skill_live.md",
+    "api_count": 4
+  },
+  {
+    "category": "电商商家运营赋能-商家服务API",
+    "module": "member",
+    "file": "skill_member.md",
+    "api_count": 1
+  },
+  {
+    "category": "代发API",
+    "module": "dropshipping",
+    "file": "skill_dropshipping.md",
+    "api_count": 16
+  },
+  {
+    "category": "工具API",
+    "module": "tool",
+    "file": "skill_tool.md",
+    "api_count": 1
+  },
+  {
+    "category": "发票API",
+    "module": "invoice",
+    "file": "skill_invoice.md",
+    "api_count": 2
+  },
+  {
+    "category": "商家会员API",
+    "module": "merchant",
+    "file": "skill_merchant.md",
+    "api_count": 4
+  }
+]
